@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Americana Fiscaliza</title>
-<meta name="description" content="O que cada vereador de Americana-SP faz: presença nas sessões, propostas e votos. Só dados oficiais da Câmara Municipal, com link para a fonte.">
+<meta name="description" content="O que o prefeito e cada vereador de Americana-SP fazem: presença nas sessões, propostas, votos e gastos. Só dados oficiais da Câmara Municipal, com link para a fonte.">
 <meta property="og:title" content="Americana Fiscaliza">
 <meta property="og:url" content="https://americanafiscaliza.com.br/">
 <link rel="canonical" href="https://americanafiscaliza.com.br/">
@@ -20,10 +20,11 @@
   <div class="topo-linha">
     <a class="marca" href="#/"><img src="img/logo.png?v=2" alt="Americana Fiscaliza" width="240" height="88"></a>
     <select id="mandato" aria-label="Mandato"><option>Mandato 2025–2028</option></select>
+    <select id="tipo" aria-label="Ver vereadores ou prefeito"><option value="vereadores">Vereadores</option><option value="prefeito">Prefeito</option></select>
     <p class="atualizado-topo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="atualizado-topo"></span></p>
   </div>
-  <nav>
-    <a href="#/">Prefeito e vereadores</a>
+  <nav id="menu">
+    <a href="#/">Vereadores</a>
     <a href="#/busca">Meu bairro</a>
     <a href="#/gastos">Gastos</a>
     <a href="#/sessoes">Sessões</a>

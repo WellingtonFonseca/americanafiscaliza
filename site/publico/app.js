@@ -111,47 +111,25 @@ function desenharLista() {
   }[ordem] || "";
 }
 
+const milhoes = (x) => (x / 1e6).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " milhões";
 const chave = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 function telaInicio() {
   const partidos = [...new Set(R.vereadores.map((v) => v.partido))].sort();
   const pt = R.pago_total;
-  const milhoes = (x) => (x / 1e6).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " milhões";
-  // salário do prefeito: valor real nos meses com a folha da Prefeitura importada; nos outros, estimativa pelo subsídio fixado em lei
-  const sub = P && P.cadastro && P.cadastro.subsidio;
-  const nMeses = (R.meses_folha || []).length;
-  const fp = (P && P.folha) || {};
-  const reaisPref = (R.meses_folha || []).filter((k) => fp[k] && fp[k].prefeito);
-  const nEst = nMeses - reaisPref.length;
-  const somaReal = reaisPref.reduce((t, k) => t + fp[k].prefeito.bruto, 0);
-  const prefEst = sub && nMeses ? Math.round((somaReal + sub.prefeito * nEst) * 100) / 100 : 0;
-  const periodoReal = reaisPref.length ? (reaisPref.length === 1 ? nomeMesNum(reaisPref[0]) : `${nomeMesNum(reaisPref[0])} a ${nomeMesNum(reaisPref[reaisPref.length - 1])}`) : "";
   const contador = pt && pt.de ? `<div class="destaque">
-      <span class="etiqueta">Folha oficial</span>
-      <b>R$ ${milhoes(pt.vereadores + pt.equipes + prefEst)}</b>
-      <span>pagos ${prefEst ? "ao prefeito, " : ""}aos vereadores e às equipes dos gabinetes de ${nomeMes(pt.de)} a ${nomeMes(pt.ate)}</span>
+      <span class="etiqueta">Folha oficial da Câmara</span>
+      <b>R$ ${milhoes(pt.vereadores + pt.equipes)}</b>
+      <span>pagos aos vereadores e às equipes dos gabinetes de ${nomeMes(pt.de)} a ${nomeMes(pt.ate)}</span>
       <ul class="arvore">
-        ${prefEst ? `<li><span>Prefeito${nEst ? " *" : ""}</span><strong>${reais(prefEst)}</strong></li>` : ""}
         <li><span>Vereadores</span><strong>${reais(pt.vereadores)}</strong></li>
         <li><span>Equipes dos gabinetes</span><strong>${reais(pt.equipes)}</strong></li>
       </ul>
-      <small>Vereadores e equipes: soma dos salários brutos na folha oficial da Câmara, mês a mês. ${ext(R.folha_info.fonte, "Portal da Transparência")} · <a href="#/gastos">Ver por vereador</a></small>
-      ${prefEst ? `<small>${nEst ? "* " : ""}Prefeito: ${reaisPref.length ? `valor real de ${periodoReal} (${reais(somaReal)}), da folha da Prefeitura. ` : ""}${nEst ? `${reaisPref.length ? "Nos outros" : "Nos"} ${nEst} meses é <b class="inline">estimativa</b>: ${reais(sub.prefeito)} por mês, o salário fixado em lei. ${ext(sub.pdf, "Ver a lei")} · ` : ""}<a href="#/prefeito?aba=gastos">Ver o prefeito</a></small>` : ""}
-    </div>` : "";
-  const orc = P && (P.orcamento_gabinete || []).slice(-1)[0];
-  const cartaoOrc = orc && orc.orgaos ? `<div class="destaque destaque-orc">
-      <span class="etiqueta">Orçamento ${orc.ano}</span>
-      <b>R$ ${(orc.total / 1e9).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bilhão</b>
-      <span>previstos na lei do orçamento para as secretarias e órgãos do município em ${orc.ano}</span>
-      <ul class="arvore">
-        ${orc.orgaos.slice(0, 5).map((g) => `<li><span>${$(g.nome)}</span><strong>${reais(g.valor)}</strong></li>`).join("")}
-      </ul>
-      <small>Valor previsto, não o que já foi gasto. ${ext(orc.pdf, "Ver a lei")} · <a href="#/prefeito?aba=gastos">Ver as ${orc.orgaos.length} secretarias e órgãos</a></small>
+      <small>Soma dos salários brutos na folha oficial da Câmara, mês a mês. ${ext(R.folha_info.fonte, "Portal da Transparência")} · <a href="#/gastos">Ver por vereador</a></small>
     </div>` : "";
   return `
-    <h1 class="so-leitor">O que o prefeito e cada vereador de Americana fazem</h1>
+    <h1 class="so-leitor">O que cada vereador de Americana faz</h1>
     ${contador}
-    ${cartaoOrc}
     <div class="entradas">
       <a href="#/busca"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><b>O que pediram pelo seu bairro?</b><span>Digite o bairro ou a rua e veja os pedidos de melhoria, quem pediu e o que se repete.</span></span></a>
       <a href="#/repetidos"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><span><b>O problema que não some</b><span>Ruas onde o mesmo pedido voltou várias vezes desde 2025.</span></span></a>
@@ -160,7 +138,6 @@ function telaInicio() {
     </div>
     ${avisoSessoes()}
     ${R.vereadores.some((v) => v.propostas_parcial || !v.propostas_baixadas) ? `<div class="aviso">Para ${R.vereadores.filter((v) => v.propostas_parcial || !v.propostas_baixadas).length} vereadores as propostas ainda estão parciais (o sistema da Câmara não abriu a página completa deles). Isso está marcado na ficha de cada um.</div>` : ""}
-    ${cartaoPrefeitoLista()}
     <h2>Vereadores</h2>
     <div class="filtros">
       <input id="f-nome" type="search" placeholder="Procurar pelo nome" aria-label="Procurar vereador pelo nome">
@@ -529,18 +506,16 @@ function telaGastos() {
       <p class="comp-mais"><a href="#/v/${v.slug}?aba=gastos">Ver nomes da equipe, destino das emendas e outros meses</a></p>
     </div>`;
   }).join("");
-  return `<h1>Gastos do prefeito e de cada vereador</h1>
+  return `<h1>Gastos de cada vereador</h1>
     <div class="aviso info">Quanto cada vereador recebe, quanto custa a equipe do gabinete, quanto indicou em emendas do orçamento e o que o gabinete usou. Toque num quadro para ver os detalhes e escolher outros meses. A barrinha compara com o maior valor de cada quadro.</div>
     <div class="aviso">Salário e equipe são de <b>${mes}</b>, último mês fechado da folha. Emenda é o valor <b>previsto</b> no orçamento, não o que já foi gasto. Cópias e combustível são o total do ano no relatório da Câmara, que vem em quantidades, não em reais.</div>
-    ${cartaoPrefeitoGastos()}
     ${cartoes}
     <p class="suave">Fontes: folha de pagamento no ${i ? ext(i.fonte, "Portal da Transparência") : "Portal da Transparência"}; emendas na ${e ? ext(e.documento, "lei do orçamento aprovada") : "lei do orçamento"}; cópias e combustível nos relatórios ${ext("https://www.camara-americana.sp.gov.br/Download/Listar/46", "Gastos com Gabinete")}.</p>`;
 }
 
 // ------------------------------------------------------------------ prefeito
-// O prefeito aparece junto com os vereadores (lista, ficha em abas, gastos), com os dados que valem para ele.
+// O prefeito tem telas só dele, escolhidas no seletor "Prefeito" do topo.
 const SIT_PREF = { aprovado: ["Aprovados", "sim"], tramitando: ["Ainda em votação", "neutro"], retirado: ["Retirados pelo prefeito", ""], rejeitado: ["Rejeitados ou arquivados", "nao"] };
-const ABAS_PREF = [["gastos", "Gastos"], ["propostas", "Projetos"], ["vetos", "Vetos"], ["votos", "Votos"]];
 const ICONE_PREF = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2 10l10-6 10 6"/></svg>`;
 let P = null;
 async function carregarPrefeito() {
@@ -552,35 +527,71 @@ const nomePref = () => (P && P.cadastro && P.cadastro.nome) || "Prefeito";
 const mesesFolhaPref = () => Object.keys((P && P.folha) || {}).sort();
 const mesesTce = () => Object.keys((P && P.tce) || {}).sort();
 
-function cartaoPrefeitoLista() {
-  if (!P) return "";
-  const s = (P.cadastro || {}).subsidio;
-  return `<h2>Prefeito</h2>
-    <ul class="lista-ver lista-pref"><li><a href="#/prefeito">
-      <span class="foto-icone">${ICONE_PREF}</span>
-      <span class="corpo">
-        <span class="linha-nome"><span class="nome">${$(nomePref())}</span> <span class="partido">Prefeito</span></span>
-        <span class="principal"><b>${num(P.projetos.length)}</b> projetos enviados à Câmara</span>
-        <span class="extra">${num(P.vetos.length)} vetos${s ? ` · Salário fixado em lei: ${reais(s.prefeito)}` : ""}</span>
-      </span>
-      <svg class="seta" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </a></li></ul>`;
+// Início do prefeito: resumo com o salário, o orçamento e as portas para cada tela.
+function cartaoFolhaPrefeito() {
+  // valor real nos meses com a folha da Prefeitura importada; nos outros, estimativa pelo subsídio fixado em lei
+  const sub = P.cadastro && P.cadastro.subsidio;
+  const meses = R.meses_folha || [];
+  const fp = P.folha || {};
+  const reaisPref = meses.filter((k) => fp[k] && fp[k].prefeito);
+  const nEst = meses.length - reaisPref.length;
+  const somaReal = reaisPref.reduce((t, k) => t + fp[k].prefeito.bruto, 0);
+  const total = sub && meses.length ? Math.round((somaReal + sub.prefeito * nEst) * 100) / 100 : 0;
+  if (!total) return "";
+  const periodoReal = reaisPref.length ? (reaisPref.length === 1 ? nomeMesNum(reaisPref[0]) : `${nomeMesNum(reaisPref[0])} a ${nomeMesNum(reaisPref[reaisPref.length - 1])}`) : "";
+  const uf = mesesFolhaPref().slice(-1)[0], pf = uf ? fp[uf].prefeito : null;
+  return `<div class="destaque">
+      <span class="etiqueta">Salário do prefeito</span>
+      <b>${reais(total)}${nEst ? " *" : ""}</b>
+      <span>pagos ao prefeito de ${nomeMes(meses[0])} a ${nomeMes(meses[meses.length - 1])}</span>
+      <ul class="arvore">
+        ${pf ? `<li><span>Salário bruto em ${nomeMesNum(uf)}</span><strong>${reais(pf.bruto)}</strong></li>` : ""}
+        <li><span>Salário fixado em lei</span><strong>${reais(sub.prefeito)} por mês</strong></li>
+      </ul>
+      <small>${reaisPref.length ? `Valor real de ${periodoReal} (${reais(somaReal)}), da folha da Prefeitura. ` : ""}${nEst ? `* ${reaisPref.length ? "Nos outros" : "Nos"} ${nEst} meses é <b class="inline">estimativa</b> pelo salário fixado em lei. ${ext(sub.pdf, "Ver a lei")} · ` : ""}<a href="#/prefeito/gastos?aba=salarios">Ver salários mês a mês</a></small>
+    </div>`;
 }
 
-function cartaoPrefeitoGastos() {
-  if (!P) return "";
-  const s = (P.cadastro || {}).subsidio, o = (P.orcamento_gabinete || []).slice(-1)[0];
-  const ult = mesesTce().slice(-1)[0], t = ult ? P.tce[ult] : null;
-  const uf = mesesFolhaPref().slice(-1)[0], pf = uf ? P.folha[uf].prefeito : null;
-  return `<div class="comp">
-      <div class="comp-cab"><span class="foto-icone pequena">${ICONE_PREF}</span>
-        <div><a class="comp-nome" href="#/prefeito">${$(nomePref())}</a><span class="comp-partido">Prefeito</span></div></div>
-      <div class="comp-grade comp-dinheiro">
-        <a class="comp-num" href="#/prefeito?aba=gastos"><b>${pf ? reais(pf.bruto) : s ? reais(s.prefeito) : "—"}</b><span>${pf ? `Salário bruto do prefeito em ${nomeMesNum(uf)} (folha da Prefeitura)` : "Salário mensal fixado em lei (subsídio)"}</span></a>
-        <a class="comp-num" href="#/prefeito?aba=gastos"><b>${o ? reais(o.valor) : "—"}</b><span>Orçamento do Gabinete do Prefeito em ${o ? o.ano : ""}</span></a>
-        <a class="comp-num" href="#/prefeito?aba=gastos"><b>${t ? reais(t.totais.pago) : "—"}</b><span>Pago por toda a Prefeitura em ${t ? nomeMesNum(ult) : ""}</span></a>
-      </div>
-      <p class="comp-mais"><a href="#/prefeito?aba=gastos">Ver quem mais recebeu e outros meses</a></p>
+function cartaoOrcamento() {
+  const orc = (P.orcamento_gabinete || []).slice(-1)[0];
+  if (!orc || !orc.orgaos) return "";
+  return `<div class="destaque destaque-orc">
+      <span class="etiqueta">Orçamento ${orc.ano}</span>
+      <b>R$ ${(orc.total / 1e9).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bilhão</b>
+      <span>previstos na lei do orçamento para as secretarias e órgãos do município em ${orc.ano}</span>
+      <ul class="arvore">
+        ${orc.orgaos.slice(0, 5).map((g) => `<li><span>${$(g.nome)}</span><strong>${reais(g.valor)}</strong></li>`).join("")}
+      </ul>
+      <small>Valor previsto, não o que já foi gasto. ${ext(orc.pdf, "Ver a lei")} · <a href="#/prefeito/gastos?aba=secretarias">Ver as ${orc.orgaos.length} secretarias e órgãos</a></small>
+    </div>`;
+}
+
+function cabecaPrefeito() {
+  const cad = P.cadastro || {};
+  return `<div class="cabeca-ver"><span class="foto-icone grande">${ICONE_PREF}</span>
+      <div><h1>${$(nomePref())}</h1><p class="suave">${$(cad.cargo || "Prefeito")} · Mandato ${$(cad.mandato || "")}</p></div></div>`;
+}
+
+const ICONES = {
+  dinheiro: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6.5V8m0 8v1.5"/></svg>`,
+  documento: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>`,
+  veto: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>`,
+  voto: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>`,
+};
+
+function telaPrefeitoInicio() {
+  const c = P.contagem || {};
+  const derrubados = P.vetos.filter((x) => /derrubou/.test(x.explica)).length;
+  const porta = (href, ic, titulo, texto) => `<a href="${href}"><span class="icone">${ICONES[ic]}</span><span><b>${titulo}</b><span>${texto}</span></span></a>`;
+  return `${cabecaPrefeito()}
+    <div class="caixa suave">O prefeito não é vereador: ele não vota nem tem presença nas sessões. Aqui estão o salário e os gastos, os projetos que ele mandou para a Câmara, o que ele vetou e como os vereadores votaram nas matérias dele.${(P.cadastro || {}).fonte_nome ? `<br>Nome conforme ${ext(P.cadastro.fonte_nome, $(P.cadastro.fonte_nome_texto || "documento oficial"))}.` : ""}</div>
+    ${cartaoFolhaPrefeito()}
+    ${cartaoOrcamento()}
+    <div class="entradas">
+      ${porta("#/prefeito/gastos", "dinheiro", "Salários e gastos", "Salário do prefeito, dos secretários e do Gabinete, orçamento e gastos de cada secretaria.")}
+      ${porta("#/prefeito/projetos", "documento", `${num(P.projetos.length)} projetos enviados à Câmara`, `${num(c.aprovado || 0)} aprovados e ${num(c.tramitando || 0)} ainda em votação, desde ${data(R.inicio_mandato)}.`)}
+      ${porta("#/prefeito/vetos", "veto", `${num(P.vetos.length)} vetos`, `Projetos de vereadores que o prefeito vetou. A Câmara derrubou ${num(derrubados)} ${derrubados === 1 ? "veto" : "vetos"}.`)}
+      ${porta("#/prefeito/votos", "voto", "Como os vereadores votam", "Quem votou a favor e contra os projetos e vetos do prefeito.")}
     </div>`;
 }
 
@@ -687,13 +698,66 @@ function itemProjetoPref(p) {
     <div class="meta">Chegou à Câmara em ${data(p.data)}</div></li>`;
 }
 
-async function telaPrefeito(aba, mes) {
+// Telas do prefeito: #/prefeito (início), #/prefeito/gastos, /projetos, /vetos, /votos.
+const TELAS_PREF = ["gastos", "projetos", "vetos", "votos"];
+const ABAS_GASTOS_PREF = [["salarios", "Salários"], ["secretarias", "Secretarias"], ["prefeitura", "Toda a Prefeitura"]];
+
+async function telaPrefeito(sub, aba, mes) {
   await carregarPrefeito();
   if (!P) return `<h1>Prefeito</h1><p>Os dados do prefeito ainda não foram coletados.</p>`;
-  if (!ABAS_PREF.some(([k]) => k === aba)) aba = "gastos";
-  const cad = P.cadastro || {}, s = cad.subsidio, o = (P.orcamento_gabinete || []).slice(-1)[0];
+  if (!TELAS_PREF.includes(sub)) return telaPrefeitoInicio();
+  const voltar = `<a class="voltar" href="#/prefeito">← ${$(nomePref())}</a>`;
+  if (sub === "gastos") return voltar + telaPrefeitoGastos(aba, mes);
+  if (sub === "projetos") return voltar + telaPrefeitoProjetos();
+  if (sub === "vetos") return voltar + telaPrefeitoVetos();
+  return voltar + telaPrefeitoVotos();
+}
+
+function telaPrefeitoGastos(aba, mes) {
+  if (!ABAS_GASTOS_PREF.some(([k]) => k === aba)) aba = "salarios";
+  const s = (P.cadastro || {}).subsidio, o = (P.orcamento_gabinete || []).slice(-1)[0];
+  return `<h1>Salários e gastos</h1>
+    <div class="abas" role="tablist">
+      ${ABAS_GASTOS_PREF.map(([k, t]) => `<button role="tab" data-aba="${k}" aria-selected="${k === aba}">${t}</button>`).join("")}
+    </div>
+
+    <section class="painel" data-painel="salarios"${aba === "salarios" ? "" : " hidden"}>
+    <h2>Salários fixados em lei</h2>
+    <div class="numeros um">
+      ${s ? `<div class="numero"><b>${reais(s.prefeito)}</b><span>salário mensal do prefeito (subsídio fixado em lei)</span><small>${ext(s.pdf, $(s.lei))}</small></div>
+      <div class="numero"><b>${reais(s.vice)}</b><span>salário mensal do vice-prefeito</span></div>
+      <div class="numero"><b>${reais(s.secretarios)}</b><span>salário mensal de cada secretário municipal</span></div>` : ""}
+    </div>
+    ${s ? `<div class="aviso">${$(s.obs)}</div>` : ""}
+    <h2>Salários pagos, mês a mês</h2>
+    ${seletorFolhaPref(mes)}
+    </section>
+
+    <section class="painel" data-painel="secretarias"${aba === "secretarias" ? "" : " hidden"}>
+    <h2>Orçamento e gastos de cada secretaria</h2>
+    ${o ? `<div class="numeros um"><div class="numero"><b>${reais(o.valor)}</b><span>orçamento do Gabinete do Prefeito em ${o.ano}</span><small>${ext(o.pdf, $(o.lei))}</small></div></div>` : ""}
+    ${o && o.orgaos ? `<label class="seletor">Ano <select id="ano-orc">${P.orcamento_gabinete.filter((x) => x.orgaos).slice().reverse().map((x) => `<option value="${x.ano}">${x.ano}</option>`).join("")}</select></label>
+    <div id="painel-orc">${tabelaOrc(o.ano)}</div>` : `<div class="aviso">O orçamento por secretaria ainda não foi incluído.</div>`}
+    </section>
+
+    <section class="painel" data-painel="prefeitura"${aba === "prefeitura" ? "" : " hidden"}>
+    <h2>Despesas de toda a Prefeitura</h2>
+    <div class="aviso info">Despesas de <b>toda a Prefeitura</b> (sem o DAE, a Guarda e os outros órgãos), como a própria Prefeitura informou ao Tribunal de Contas do Estado (TCE-SP). O sistema do TCE não separa o que é do Gabinete do Prefeito.</div>
+    ${seletorTce(mes)}
+    </section>`;
+}
+
+function telaPrefeitoProjetos() {
   const c = P.contagem || {};
-  const total = P.projetos.length;
+  const grupoCartao = (g) => `<div class="numero"><b>${num(c[g] || 0)}</b><span>${SIT_PREF[g][0]}</span></div>`;
+  return `<h1>Projetos que o prefeito mandou para a Câmara</h1>
+    <p>${num(P.projetos.length)} projetos desde ${data(R.inicio_mandato)}. ${ext(P.fonte_projetos, "Conferir na Câmara")}</p>
+    <div class="numeros">${["aprovado", "tramitando", "retirado"].map(grupoCartao).join("")}${c.rejeitado ? grupoCartao("rejeitado") : ""}</div>
+    <p class="suave">“Aprovado” segue a situação que o sistema da Câmara mostra hoje para cada projeto. Um projeto aprovado em primeira discussão ainda precisa da segunda.</p>
+    <ul class="itens">${P.projetos.map(itemProjetoPref).join("")}</ul>`;
+}
+
+function telaPrefeitoVetos() {
   const nomeVer = (sl) => { const v = vereador(sl); return v ? v.apelido : sl; };
   const vetos = P.vetos.map((x) => `<li><span class="tag ${/derrubou/.test(x.explica) ? "sim" : /não foi votado/.test(x.explica) ? "neutro" : "nao"}">${$(x.explica)}</span> ${ext(SISCAM_DOC(x.id), $(x.ident))}
       <div>${$(x.assunto).slice(0, 260)}${x.assunto.length > 260 ? "…" : ""}</div>
@@ -701,6 +765,19 @@ async function telaPrefeito(aba, mes) {
   const derrubados = P.vetos.filter((x) => /derrubou/.test(x.explica)).length;
   const mantidos = P.vetos.filter((x) => /manteve/.test(x.explica)).length;
   const pend = P.vetos.length - derrubados - mantidos;
+  return `<h1>Vetos</h1>
+    <p>Quando a Câmara aprova um projeto, o prefeito pode sancionar (virar lei) ou vetar, no todo ou em parte. O veto volta para a Câmara, que decide se mantém ou derruba.</p>
+    <div class="numeros">
+      <div class="numero"><b>${num(P.vetos.length)}</b><span>projetos de vereadores com veto desde ${data(R.inicio_mandato)}</span></div>
+      <div class="numero"><b>${num(mantidos)}</b><span>vetos mantidos pela Câmara</span></div>
+      <div class="numero"><b>${num(derrubados)}</b><span>vetos derrubados pela Câmara</span></div>
+      ${pend ? `<div class="numero"><b>${num(pend)}</b><span>ainda sem votação</span></div>` : ""}
+    </div>
+    <ul class="itens">${vetos}</ul>
+    <div class="aviso">Esta lista vem da pesquisa oficial da Câmara pela situação “Veto” de cada projeto. Um projeto vetado cuja situação depois mudou no sistema (por exemplo, para arquivado) pode não aparecer aqui.</div>`;
+}
+
+function telaPrefeitoVotos() {
   const votacoes = P.votacoes.map((x) => {
     const partes = Object.entries(x.votos).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${$(k)}: ${num(n)}`).join(" · ");
     return `<li><span class="tag ${x.resultado === "Aprovado" ? "sim" : x.resultado ? "nao" : ""}">${$(x.resultado || "Resultado não informado")}</span> ${ext(x.url, $(x.materia))}
@@ -712,66 +789,12 @@ async function telaPrefeito(aba, mes) {
     return `<tr><th><a href="#/v/${v.slug}?aba=votos">${$(v.apelido)}</a></th><td>${num(k["A favor"] || 0)}</td><td>${num(k["Contra"] || 0)}</td><td>${num(k["Ausente"] || 0)}</td><td>${num(k["Não vota"] || 0)}</td></tr>`;
   }).join("");
   const pv = P.periodo_votos;
-  const grupoCartao = (g) => {
-    const [rot] = SIT_PREF[g];
-    return `<div class="numero"><b>${num(c[g] || 0)}</b><span>${rot}</span></div>`;
-  };
-  return `<a class="voltar" href="#/">← Prefeito e vereadores</a>
-    <div class="cabeca-ver"><span class="foto-icone grande">${ICONE_PREF}</span>
-      <div><h1>${$(nomePref())}</h1><p class="suave">${$(cad.cargo || "Prefeito")} · Mandato ${$(cad.mandato || "")}</p></div></div>
-    <div class="caixa suave">O prefeito não é vereador: ele não vota nem tem presença nas sessões. Aqui estão o salário e os gastos, os projetos que ele mandou para a Câmara, o que ele vetou e como os vereadores votaram nas matérias dele.${cad.fonte_nome ? `<br>Nome conforme ${ext(cad.fonte_nome, $(cad.fonte_nome_texto || "documento oficial"))}.` : ""}</div>
-
-    <div class="abas" role="tablist">
-      ${ABAS_PREF.map(([k, t]) => `<button role="tab" data-aba="${k}" aria-selected="${k === aba}">${t}</button>`).join("")}
-    </div>
-
-    <section class="painel" data-painel="gastos"${aba === "gastos" ? "" : " hidden"}>
-    <h2>Anual</h2>
-    <div class="numeros um">
-      ${s ? `<div class="numero"><b>${reais(s.prefeito)}</b><span>salário mensal do prefeito (subsídio fixado em lei)</span><small>${ext(s.pdf, $(s.lei))}</small></div>
-      <div class="numero"><b>${reais(s.vice)}</b><span>salário mensal do vice-prefeito</span></div>
-      <div class="numero"><b>${reais(s.secretarios)}</b><span>salário mensal de cada secretário municipal</span></div>` : ""}
-      ${o ? `<div class="numero"><b>${reais(o.valor)}</b><span>orçamento do Gabinete do Prefeito em ${o.ano}</span><small>${ext(o.pdf, $(o.lei))}</small></div>` : ""}
-    </div>
-    ${s ? `<div class="aviso">${$(s.obs)}</div>` : ""}
-    ${o && o.orgaos ? `<h3>Orçamento de cada secretaria e órgão</h3>
-    <label class="seletor">Ano <select id="ano-orc">${P.orcamento_gabinete.filter((x) => x.orgaos).slice().reverse().map((x) => `<option value="${x.ano}">${x.ano}</option>`).join("")}</select></label>
-    <div id="painel-orc">${tabelaOrc(o.ano)}</div>` : ""}
-    <h2>Mensal</h2>
-    ${mesesFolhaPref().length ? `<h3>Salários do prefeito, dos secretários e do Gabinete</h3>${seletorFolhaPref(mes)}<h3>Despesas de toda a Prefeitura</h3>` : ""}
-    <div class="aviso info">Despesas de <b>toda a Prefeitura</b> (sem o DAE, a Guarda e os outros órgãos), como a própria Prefeitura informou ao Tribunal de Contas do Estado (TCE-SP). O sistema do TCE não separa o que é do Gabinete do Prefeito.</div>
-    ${seletorTce(mes)}
-    </section>
-
-    <section class="painel" data-painel="propostas"${aba === "propostas" ? "" : " hidden"}>
-    <h2>Projetos que o prefeito mandou para a Câmara</h2>
-    <p>${num(total)} projetos desde ${data(R.inicio_mandato)}. ${ext(P.fonte_projetos, "Conferir na Câmara")}</p>
-    <div class="numeros">${["aprovado", "tramitando", "retirado"].map(grupoCartao).join("")}${c.rejeitado ? grupoCartao("rejeitado") : ""}</div>
-    <p class="suave">“Aprovado” segue a situação que o sistema da Câmara mostra hoje para cada projeto. Um projeto aprovado em primeira discussão ainda precisa da segunda.</p>
-    <ul class="itens">${P.projetos.map(itemProjetoPref).join("")}</ul>
-    </section>
-
-    <section class="painel" data-painel="vetos"${aba === "vetos" ? "" : " hidden"}>
-    <h2>Vetos</h2>
-    <p>Quando a Câmara aprova um projeto, o prefeito pode sancionar (virar lei) ou vetar, no todo ou em parte. O veto volta para a Câmara, que decide se mantém ou derruba.</p>
-    <div class="numeros">
-      <div class="numero"><b>${num(P.vetos.length)}</b><span>projetos de vereadores com veto desde ${data(R.inicio_mandato)}</span></div>
-      <div class="numero"><b>${num(mantidos)}</b><span>vetos mantidos pela Câmara</span></div>
-      <div class="numero"><b>${num(derrubados)}</b><span>vetos derrubados pela Câmara</span></div>
-      ${pend ? `<div class="numero"><b>${num(pend)}</b><span>ainda sem votação</span></div>` : ""}
-    </div>
-    <ul class="itens">${vetos}</ul>
-    <div class="aviso">Esta lista vem da pesquisa oficial da Câmara pela situação “Veto” de cada projeto. Um projeto vetado cuja situação depois mudou no sistema (por exemplo, para arquivado) pode não aparecer aqui.</div>
-    </section>
-
-    <section class="painel" data-painel="votos"${aba === "votos" ? "" : " hidden"}>
-    <h2>Como os vereadores votam nas matérias do prefeito</h2>
+  return `<h1>Como os vereadores votam nas matérias do prefeito</h1>
     ${pv ? `<p>${num(P.votacoes.length)} votações de projetos e vetos do prefeito nas sessões já coletadas (de ${data(pv[0])} a ${data(pv[1])}). Votar “a favor” de um veto quer dizer manter o veto.</p>` : ""}
     ${avisoSessoes()}
     <div class="tabela-rolar"><table class="tabela-votos"><thead><tr><th>Vereador</th><th>A favor</th><th>Contra</th><th>Ausente</th><th>Não vota</th></tr></thead><tbody>${linhasVer}</tbody></table></div>
     <p class="suave">“Não vota” costuma aparecer para quem preside a sessão, que pelo regimento só vota em alguns casos. “Ausente” é ausente no momento daquela votação.</p>
-    <ul class="itens">${votacoes}</ul>
-    </section>`;
+    <ul class="itens">${votacoes}</ul>`;
 }
 
 // ------------------------------------------------------------------ sessões e sobre
@@ -838,15 +861,42 @@ async function telaSobre() {
     <p>Avise por ${corr}. Diga a página e o número que está errado; se puder, mande o link oficial certo. Corrigimos o quanto antes e registramos a correção.</p>`;
 }
 
+// ------------------------------------------------------------------ vereadores ou prefeito
+// O seletor abaixo do mandato troca o site inteiro: menu, início e telas de um ou de outro.
+const MENUS = {
+  vereadores: [["", "Vereadores"], ["busca", "Meu bairro"], ["gastos", "Gastos"], ["sessoes", "Sessões"], ["sobre", "Sobre"]],
+  prefeito: [["prefeito", "Início"], ["prefeito/gastos", "Gastos"], ["prefeito/projetos", "Projetos"], ["prefeito/vetos", "Vetos"], ["prefeito/votos", "Votos"], ["sobre", "Sobre"]],
+};
+let TIPO = (() => { try { return localStorage.getItem("tipo") === "prefeito" ? "prefeito" : "vereadores"; } catch (e) { return "vereadores"; } })();
+function mudarTipo(t) { TIPO = t; try { localStorage.setItem("tipo", t); } catch (e) { /* vale só nesta visita */ } }
+const selTipo = document.getElementById("tipo");
+selTipo.onchange = () => { mudarTipo(selTipo.value); location.hash = TIPO === "prefeito" ? "#/prefeito" : "#/"; };
+
+function desenharMenu(partes) {
+  // telas neutras (Sobre) mantêm a escolha; as outras dizem de quem são
+  if (partes[0] === "prefeito") mudarTipo("prefeito");
+  else if (partes[0] !== "sobre") mudarTipo("vereadores");
+  selTipo.value = TIPO;
+  document.querySelector(".topo .marca").setAttribute("href", TIPO === "prefeito" ? "#/prefeito" : "#/");
+  const atual = partes[0] === "prefeito" ? partes.slice(0, 2).join("/") : partes[0] === "v" || partes[0] === "comparar" || partes[0] === "repetidos" ? "" : partes[0] || "";
+  document.getElementById("menu").classList.toggle("seis", MENUS[TIPO].length === 6);
+  document.getElementById("menu").innerHTML = MENUS[TIPO].map(([k, t]) => `<a href="#/${k}"${k === atual ? ' class="ativo" aria-current="page"' : ""}>${t}</a>`).join("");
+}
+
 // ------------------------------------------------------------------ rotas
 async function rota() {
   const h = location.hash.replace(/^#\/?/, "").split("#")[0];
-  const [caminho, qs] = h.split("?");
+  let [caminho, qs] = h.split("?");
   const partes = caminho.split("/").filter(Boolean);
-  document.querySelectorAll(".topo nav a").forEach((a) => {
-    const alvo = a.getAttribute("href").replace(/^#\/?/, "");
-    a.classList.toggle("ativo", alvo === (partes[0] || "") || (alvo === "" && (partes[0] === "v" || partes[0] === "prefeito")));
-  });
+  // endereços antigos (#/prefeito?aba=...) levam para a tela nova
+  const abaAntiga = partes[0] === "prefeito" && !partes[1] && new URLSearchParams(qs || "").get("aba");
+  if (abaAntiga) {
+    partes[1] = abaAntiga === "propostas" ? "projetos" : abaAntiga;
+    const q = new URLSearchParams(qs || ""); q.delete("aba"); if (partes[1] === "gastos" && q.get("mes")) q.set("aba", "prefeitura");
+    qs = q.toString();
+    history.replaceState(null, "", `#/prefeito/${partes[1]}${qs ? "?" + qs : ""}`);
+  }
+  desenharMenu(partes);
   try {
     if (!R) {
       R = await carregar("resumo.json");
@@ -865,7 +915,7 @@ async function rota() {
     if (partes[0] === "v" && partes[2]) html = await telaGrupo(partes[1], partes[2]);
     else if (partes[0] === "v") html = await telaVereador(partes[1], new URLSearchParams(qs || "").get("aba"), new URLSearchParams(qs || "").get("mes"));
     else if (partes[0] === "busca") html = await telaBusca(new URLSearchParams(qs || "").get("q"));
-    else if (partes[0] === "prefeito") html = await telaPrefeito(new URLSearchParams(qs || "").get("aba"), new URLSearchParams(qs || "").get("mes"));
+    else if (partes[0] === "prefeito") html = await telaPrefeito(partes[1], new URLSearchParams(qs || "").get("aba"), new URLSearchParams(qs || "").get("mes"));
     else if (partes[0] === "sessoes") html = telaSessoes();
     else if (partes[0] === "gastos") html = telaGastos();
     else if (partes[0] === "comparar") html = telaComparar();
@@ -876,7 +926,7 @@ async function rota() {
     document.querySelectorAll(".abas button").forEach((t) => t.onclick = () => {
       document.querySelectorAll(".abas button").forEach((x) => x.setAttribute("aria-selected", x === t));
       document.querySelectorAll(".painel").forEach((p) => { p.hidden = p.dataset.painel !== t.dataset.aba; });
-      history.replaceState(null, "", partes[0] === "prefeito" ? `#/prefeito?aba=${t.dataset.aba}` : `#/v/${partes[1]}?aba=${t.dataset.aba}`);
+      history.replaceState(null, "", partes[0] === "prefeito" ? `#/prefeito/${partes[1]}?aba=${t.dataset.aba}` : `#/v/${partes[1]}?aba=${t.dataset.aba}`);
     });
     if (document.getElementById("lista-ver")) {
       ["f-nome", "f-partido", "f-ordem"].forEach((id) => document.getElementById(id).addEventListener("input", desenharLista));
@@ -891,11 +941,14 @@ async function rota() {
     const selO = document.getElementById("ano-orc");
     if (selO) selO.onchange = () => { document.getElementById("painel-orc").innerHTML = tabelaOrc(selO.value); };
     const selF = document.getElementById("mes-folha-pref");
-    if (selF) selF.onchange = () => { document.getElementById("painel-folha-pref").innerHTML = secaoFolhaPref(selF.value); };
+    if (selF) selF.onchange = () => {
+      document.getElementById("painel-folha-pref").innerHTML = secaoFolhaPref(selF.value);
+      history.replaceState(null, "", `#/prefeito/gastos?aba=salarios&mes=${selF.value}`);
+    };
     const selT = document.getElementById("mes-tce");
     if (selT) selT.onchange = () => {
       document.getElementById("painel-tce").innerHTML = secaoTce(selT.value);
-      history.replaceState(null, "", `#/prefeito?aba=gastos&mes=${selT.value}`);
+      history.replaceState(null, "", `#/prefeito/gastos?aba=prefeitura&mes=${selT.value}`);
     };
     const b = document.getElementById("mais-votos");
     if (b) b.onclick = async () => { const f = await carregar(`vereador-${partes[1]}.json`); document.getElementById("votos").innerHTML = f.votos.slice().reverse().map(itemVoto).join(""); b.remove(); };
