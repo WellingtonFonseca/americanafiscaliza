@@ -312,3 +312,8 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 18px; padding:
 .trilho-gasto { display: block; height: 10px; margin: 8px 0 4px; border-radius: 5px; background: var(--linha); overflow: hidden; }
 .trilho-gasto i { display: block; height: 100%; background: var(--laranja); }
 .lista-gasto details { margin-top: 8px; }
+
+/* Seletor Vereadores / Prefeito, logo abaixo do mandato: troca o site inteiro */
+#tipo { font: inherit; font-size: 20px; font-weight: 800; text-align: center; text-align-last: center; padding: 8px 14px; border: 2px solid var(--laranja); border-radius: 10px; background: var(--laranja-claro); color: var(--marinho); width: 100%; max-width: 360px; cursor: pointer; }
+/* Menu do prefeito tem 6 itens: no celular ficam em duas linhas de 3 */
+@media (max-width: 560px) { .topo nav.seis a { flex: 0 0 33.333%; padding-left: 0; padding-right: 0; } }
