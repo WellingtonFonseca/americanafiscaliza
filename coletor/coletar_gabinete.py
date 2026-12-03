@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Coleta os relatórios "Gastos com Gabinete" do site da Câmara (um PDF por vereador).
 
-Fonte: https://www.camara-americana.sp.gov.br/Download/Listar/46
+Fonte: https://www.camara-americana.sp.gov.br/GastosGabinetes
+(até nov/2026 era /Download/Listar/46; a Câmara trocou o site em dez/2026)
 Desde o Ato da Mesa 254/2019 a Câmara informa o consumo em unidades (cópias,
 minutos, litros), não em reais. Guardamos só o texto extraído do PDF (pdftotext)
 e o endereço do PDF original, para o repositório não crescer.
@@ -35,22 +36,38 @@ def log(msg):
 def main():
     if os.path.exists(os.path.join(PASTA, "PARAR")):
         log("arquivo PARAR existe; nada foi pedido"); return
-    lista = html.unescape(baixar(SITE + "/Download/Listar/46").decode("utf-8", "replace"))
-    links = re.findall(r'<a[^>]*href="(/Arquivos/Downloads/[^"]+\.pdf)"[^>]*>([^<]+)</a>', lista)
+    fonte = SITE + "/GastosGabinetes"
+    try:
+        lista = baixar(fonte).decode("utf-8", "replace")
+    except Exception as e:
+        # Site da Câmara fora do ar ou mudou de endereço: mantém os relatórios já guardados
+        # e deixa o resto do robô seguir; o aviso aparece no resumo da execução no GitHub.
+        log(f"não consegui abrir a lista ({e}); mantive os relatórios anteriores")
+        print(f"::warning::Gastos de gabinete: lista da Câmara não abriu ({e}); site usa os relatórios anteriores")
+        return
+    links = re.findall(r'href="(/GastosGabinetes\?id=(\d+)&(?:amp;)?handler=Arquivo)"[^>]*>.*?class="gg-nome">([^<]+)<', lista, re.S)
+    if not links:
+        log("a lista abriu mas não achei nenhum relatório; mantive os anteriores")
+        print("::warning::Gastos de gabinete: a página da Câmara mudou de formato; site usa os relatórios anteriores")
+        return
     indice = []
-    for caminho, nome in links:
-        url = SITE + caminho
+    for caminho, ident, nome in links:
+        url = SITE + html.unescape(caminho)
+        nome = html.unescape(nome)
         with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
             tmp.write(baixar(url)); tmp.flush()
             txt = subprocess.run(["pdftotext", "-layout", tmp.name, "-"], capture_output=True, text=True, check=True).stdout
             info = subprocess.run(["pdfinfo", tmp.name], capture_output=True, text=True).stdout
         criado = re.search(r"CreationDate:\s*(.+)", info)
-        arq = re.sub(r"[^a-z0-9]+", "-", caminho.split("/")[-1].lower()) + ".txt"
+        arq = f"gabinete-{ident}.txt"
         open(os.path.join(SAIDA, arq), "w", encoding="utf-8").write(txt)
         indice.append({"nome_na_lista": nome.strip(), "pdf": url, "texto": arq,
                        "criado_em": criado.group(1).strip() if criado else ""})
         log(f"{nome.strip()}: ok")
-    json.dump({"fonte": SITE + "/Download/Listar/46", "coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    # apaga textos de relatórios que não estão mais na lista
+    for velho in set(os.listdir(SAIDA)) - {a["texto"] for a in indice} - {"indice.json"}:
+        os.remove(os.path.join(SAIDA, velho))
+    json.dump({"fonte": fonte, "coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "arquivos": indice}, open(os.path.join(SAIDA, "indice.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"fim: {len(indice)} relatórios")
 
