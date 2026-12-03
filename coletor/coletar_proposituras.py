@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Coleta leve das propostas (proposituras) de cada vereador.
 
-1. Lê a lista de vereadores do site da Câmara (/Vereador) e abre o perfil de
+1. Lê a lista de vereadores do site da Câmara (/Vereadores) e abre o perfil de
    cada um (site institucional, sem restrição no robots.txt), para pegar o
    nome, partido, contato público do gabinete e o ID do autor no SISCAM.
 2. Baixa UMA página por vereador no SISCAM (/Vereadores/Proposituras/<id>),
@@ -80,44 +80,67 @@ def chave(n):
     return re.sub(r"[^a-z ]", "", n.lower()).strip()
 
 
-def main():
-    st, lista = baixar(SITE + "/Vereador", 0)
+def slugificar(x):
+    return re.sub(r"[^a-z0-9]+", "-", chave(x)).strip("-")
+
+
+def ler_vereadores():
+    """Lista atual da Câmara (site novo desde dez/2026: /Vereadores e /Vereadores/Details?id=N).
+    Devolve [] se a página não abrir ou mudar de formato."""
+    st, lista = baixar(SITE + "/Vereadores", 0)
     log(f"lista de vereadores: HTTP {st}")
-    slugs = sorted(set(re.findall(r'href="/vereadores/([a-z0-9-]+)"', lista)))
+    cards = re.findall(r'<h6[^>]*>([^<]+)</h6>.*?href="/Vereadores/Details\?id=(\d+)"', lista, re.S)
     vereadores = []
-    for slug in slugs:
-        m = re.search(r'href="/vereadores/' + slug + r'"><h4 class="color-link">(.*?)</h4>', lista)
-        apelido = limpar(m.group(1)) if m else slug
-        arq = os.path.join(PERFIS, slug + ".html")
-        if os.path.exists(arq):
-            txt = open(arq, encoding="utf-8").read()
-        else:
-            st, txt = baixar(f"{SITE}/vereadores/{slug}", PAUSA_SITE)
-            log(f"perfil {slug}: HTTP {st}")
-            if st != 200:
+    for titulo, vid in cards:
+        apelido = re.sub(r"\s*\([^()]+\)\s*$", "", limpar(titulo))
+        arq_tmp = os.path.join(PERFIS, f"id-{vid}.html")
+        txt = open(arq_tmp, encoding="utf-8").read() if os.path.exists(arq_tmp) else ""
+        if "hero-nome-completo" not in txt:
+            st, txt = baixar(f"{SITE}/Vereadores/Details?id={vid}", PAUSA_SITE)
+            log(f"perfil {apelido} (id {vid}): HTTP {st}")
+            if st != 200 or "hero-nome-completo" not in txt:
                 continue
-            open(arq, "w", encoding="utf-8").write(txt)
+            open(arq_tmp, "w", encoding="utf-8").write(txt)
+        nome = re.search(r'class="hero-subtitle hero-nome-completo[^"]*">([^<]+)<', txt)
+        nome = limpar(nome.group(1)) if nome else apelido
+        partido = re.search(r'class="hero-sigla"[^>]*>([^<]+)<', txt)
+        partido = limpar(partido.group(1)) if partido else ""
+        tel = re.search(r'class="perfil-tel"[^>]*>([^<]+)<', txt)
+        email = re.search(r"mailto:([\w.+-]+@camara-americana\.sp\.gov\.br)", txt)
         sid = re.search(r"Vereadores/Proposituras/(\d+)", txt)
-        nome = re.search(r'<h4 class="nome-ver">(.*?)</h4>', txt)
-        nome = limpar(nome.group(1)) if nome else ""
-        partido = re.search(r"\(([^()]+)\)\s*$", nome)
-        tel = re.search(r"<strong>Telefone:</strong>\s*([^<]+)", txt)
-        email = re.search(r"([\w.+-]+@camara-americana\.sp\.gov\.br)", txt)
-        foto = re.search(r'<img src="(/Arquivos/Vereadores/[^"]+)"', txt)
         vereadores.append({
-            "slug": slug, "apelido": apelido,
-            "nome": re.sub(r"\s*\([^()]+\)\s*$", "", nome),
-            "partido": partido.group(1).strip() if partido else "",
+            "slug": slugificar(f"{nome} {partido}"), "apelido": apelido, "nome": nome, "partido": partido,
             "siscam_id": int(sid.group(1)) if sid else None,
             "telefone_gabinete": tel.group(1).strip() if tel else "",
             "email_gabinete": email.group(1) if email else "",
-            "foto": SITE + foto.group(1) if foto else "",
-            "perfil_url": f"{SITE}/vereadores/{slug}",
+            "foto": f"{SITE}/Vereadores/Details?id={vid}&handler=Imagem",
+            "perfil_url": f"{SITE}/Vereadores/Details?id={vid}",
         })
+    return vereadores
+
+
+def main():
+    vereadores = ler_vereadores()
+    arq_v = os.path.join(PASTA, "vereadores.json")
+    anteriores = json.load(open(arq_v, encoding="utf-8")) if os.path.exists(arq_v) else []
+    if len(vereadores) < max(1, len(anteriores) - 2):
+        # Site da Câmara fora do ar ou mudou de formato: não apaga a lista que já temos.
+        log(f"lista nova veio com {len(vereadores)} vereadores (antes {len(anteriores)}); mantive a anterior")
+        print(f"::warning::Lista de vereadores da Câmara veio com {len(vereadores)} nomes; mantive a lista anterior ({len(anteriores)})")
+        vereadores = anteriores
+    else:
+        # Mantém o mesmo identificador (slug) de antes para quem já estava no site:
+        # nomes de arquivo, fotos e links do site dependem dele.
+        por_nome = {chave(x["nome"]): x for x in anteriores}
+        for v in vereadores:
+            antes = por_nome.get(chave(v["nome"]))
+            if antes:
+                v["slug"] = antes["slug"]
+                if chave(antes["partido"]).replace(" ", "").startswith(chave(v["partido"]).replace(" ", "")):
+                    v["partido"] = antes["partido"]  # "Podemos" em vez da sigla "PODE"
     # Perfis sem o link para o SISCAM: o ID do autor vem da lista de autores
     # do formulário de pesquisa do SISCAM (mesmo número usado na página de propostas).
     # IDs já descobertos numa execução anterior (evita pedir a lista de autores de novo)
-    arq_v = os.path.join(PASTA, "vereadores.json")
     antigos = {x["slug"]: x.get("siscam_id") for x in json.load(open(arq_v, encoding="utf-8"))} if os.path.exists(arq_v) else {}
     for v in vereadores:
         if not v["siscam_id"] and antigos.get(v["slug"]):
