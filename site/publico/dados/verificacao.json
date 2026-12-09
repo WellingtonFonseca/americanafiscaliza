@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T14:30:04+00:00",
+ "gerado_em": "2026-12-09T20:32:57+00:00",
  "checagens": [
   {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   {
    "ok": true,
-   "texto": "Gutão do Lanche: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2352 no total, todos os anos)"
-  },
-  {
-   "ok": true,
-   "texto": "Leco Soares: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2150 no total, todos os anos)"
+   "texto": "Dr. Wagner Rovina: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (4195 no total, todos os anos)"
   },
   {
    "ok": true,
    "texto": "Fernando da Farmácia: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (3907 no total, todos os anos)"
+  },
+  {
+   "ok": true,
+   "texto": "Gutão do Lanche: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2352 no total, todos os anos)"
   },
   {
    "ok": true,
@@ -27,11 +27,7 @@
   },
   {
    "ok": true,
-   "texto": "Marcos Caetano: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (3577 no total, todos os anos)"
-  },
-  {
-   "ok": true,
-   "texto": "Professora Juliana: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2518 no total, todos os anos)"
+   "texto": "Leco Soares: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2150 no total, todos os anos)"
   },
   {
    "ok": true,
@@ -47,6 +43,14 @@
   },
   {
    "ok": true,
+   "texto": "Marcos Caetano: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (3577 no total, todos os anos)"
+  },
+  {
+   "ok": true,
+   "texto": "Professora Juliana: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2518 no total, todos os anos)"
+  },
+  {
+   "ok": true,
    "texto": "Renan de Angelo: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (1570 no total, todos os anos)"
   },
   {
@@ -56,10 +60,6 @@
   {
    "ok": true,
    "texto": "Talitha de Nadai: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (1909 no total, todos os anos)"
-  },
-  {
-   "ok": true,
-   "texto": "Dr. Wagner Rovina: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (4195 no total, todos os anos)"
   },
   {
    "ok": true,
@@ -75,11 +75,11 @@
   },
   {
    "ok": true,
-   "texto": "Folha de outubro/2026: equipe de gabinete encontrada para 19 de 19 vereadores"
+   "texto": "Folha de novembro/2026: equipe de gabinete encontrada para 19 de 19 vereadores"
   },
   {
    "ok": true,
-   "texto": "Folha mês a mês sem buracos de 2025-01 a 2026-10 (22 meses)"
+   "texto": "Folha mês a mês sem buracos de 2025-01 a 2026-11 (23 meses)"
   },
   {
    "ok": true,
@@ -91,63 +91,111 @@
   },
   {
    "ok": true,
-   "texto": "31ª Sessão Ordinária de 2026, Chamada Regimental - 14:15: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "23ª Sessão Ordinária de 2026, Chamada Regimental - 14:10: todos os 18 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "32ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "1ª Sessão Extraordinária de 2026, Chamada Regimental - 09:03: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "33ª Sessão Ordinária de 2026, Chamada Regimental - 14:08: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "24ª Sessão Ordinária de 2026, Chamada Regimental - 14:00: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "34ª Sessão Ordinária de 2026, Chamada Regimental - 14:03: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "2ª Sessão Extraordinária de 2026, Chamada Regimental - 13:41: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "35ª Sessão Ordinária de 2026, Chamada Regimental - 14:12: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "25ª Sessão Ordinária de 2026, Chamada Regimental - 14:10: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "36ª Sessão Ordinária de 2026, Chamada Regimental - 14:16: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "26ª Sessão Ordinária de 2026, Chamada Regimental - 14:09: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "3ª Sessão Extraordinária de 2026, Chamada Regimental - 13:32: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "27ª Sessão Ordinária de 2026, Chamada Regimental - 14:10: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "37ª Sessão Ordinária de 2026, Chamada Regimental - 14:09: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "28ª Sessão Ordinária de 2026, Chamada Regimental - 14:16: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "38ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "29ª Sessão Ordinária de 2026, Chamada Regimental - 14:06: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "39ª Sessão Ordinária de 2026, Chamada Regimental - 14:06: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "30ª Sessão Ordinária de 2026, Chamada Regimental - 14:14: todos os 18 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "4ª Sessão Extraordinária de 2026, Chamada Regimental - 13:52: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "31ª Sessão Ordinária de 2026, Chamada Regimental - 14:15: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "40ª Sessão Ordinária de 2026, Chamada Regimental - 14:13: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "32ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "41ª Sessão Ordinária de 2026, Chamada Regimental - 14:13: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "33ª Sessão Ordinária de 2026, Chamada Regimental - 14:08: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "42ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "34ª Sessão Ordinária de 2026, Chamada Regimental - 14:03: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
-   "texto": "43ª Sessão Ordinária de 2026, Chamada Regimental - 14:18: presentes + ausentes = 19 (a Câmara tem 19 vereadores)"
+   "texto": "35ª Sessão Ordinária de 2026, Chamada Regimental - 14:12: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "36ª Sessão Ordinária de 2026, Chamada Regimental - 14:16: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "3ª Sessão Extraordinária de 2026, Chamada Regimental - 13:32: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "37ª Sessão Ordinária de 2026, Chamada Regimental - 14:09: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "38ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "39ª Sessão Ordinária de 2026, Chamada Regimental - 14:06: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "4ª Sessão Extraordinária de 2026, Chamada Regimental - 13:52: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "40ª Sessão Ordinária de 2026, Chamada Regimental - 14:13: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "41ª Sessão Ordinária de 2026, Chamada Regimental - 14:13: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "42ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "43ª Sessão Ordinária de 2026, Chamada Regimental - 14:18: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "5ª Sessão Extraordinária de 2026, Chamada Regimental - 13:07: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "45ª Sessão Ordinária de 2026, Chamada Regimental - 14:00: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
@@ -159,7 +207,7 @@
   },
   {
    "ok": true,
-   "texto": "Prefeito: cada vereador tem um registro em cada uma das 19 votações de matérias do Executivo"
+   "texto": "Prefeito: cada vereador tem um registro em cada uma das 35 votações de matérias do Executivo"
   },
   {
    "ok": true,
@@ -211,18 +259,83 @@
   }
  ],
  "avisos": [
-  "Léo da Padaria: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
   "Gualter Amado: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
-  "Pastor Miguel Pires: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
   "Juninho Dias: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
+  "Léo da Padaria: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
+  "Pastor Miguel Pires: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
   "Thiago Brochi: a página completa de propostas não abriu (o servidor da Câmara estourou o tempo). Usamos a exportação oficial da pesquisa, que traz indicações, moções, requerimentos e projetos, mas não emendas, pedidos de informação, pareceres e outros documentos.",
   "Gabinete gualter-de-almeida-amado-pdt: em Combustível, a soma dos meses (141.20) não bate com o Total impresso no PDF (131.90). O site mostra os dois.",
   "Gabinete jose-marcos-caetano-pinto-pl: em Combustível, a soma dos meses (18.80) não bate com o Total impresso no PDF (17.10). O site mostra os dois.",
   "Gabinete talitha-de-nadai-pdt: em Combustível, a soma dos meses (43.50) não bate com o Total impresso no PDF (41.00). O site mostra os dois.",
   "Folha: “JACIRA MANEO” (cargo vereador) foi ligado a Jacira Chávare só por uma parte do nome. Conferir.",
-  "Folha de outubro/2026: linhas de gabinete que não ligamos a nenhum vereador: GABINETE DA PRESIDÊNCIA (Secretario gabin presidencia).",
-  "Folha: não encontramos o pagamento de Levi Rossi como vereador em 21 de 22 meses (2025-02 a 2026-10). O site mostra “não encontrado”, sem adivinhar.",
-  "Em 1793 de 31483 pedidos de bairro o programa não conseguiu ler a rua nem o bairro no texto; eles continuam aparecendo na busca por palavra.",
+  "Folha de novembro/2026: linhas de gabinete que não ligamos a nenhum vereador: GABINETE DA PRESIDÊNCIA (Secretario gabin presidencia).",
+  "Folha: não encontramos o pagamento de Levi Rossi como vereador em 22 de 23 meses (2025-02 a 2026-11). O site mostra “não encontrado”, sem adivinhar.",
+  "23ª Sessão Ordinária de 2026, Chamada Regimental - 14:10: a chamada oficial não traz Gualter Amado (nem presente nem ausente); o site mostra “sem registro”.",
+  "23ª Sessão Ordinária de 2026, Projeto de Decreto Legislativo Nº 23/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Projeto de Lei Nº 61/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Projeto de Lei Nº 56/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 658/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 659/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 662/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 663/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 664/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 665/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 666/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 667/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 668/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 669/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 670/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 671/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 672/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 673/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 674/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 675/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 676/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 677/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 678/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 679/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Requerimento Nº 680/2026: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 375/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 377/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 378/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 379/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 380/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 381/2026 - Apelo: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 382/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "23ª Sessão Ordinária de 2026, Moção Nº 383/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Chamada Regimental - 14:14: a chamada oficial não traz Jacira Chávare (nem presente nem ausente); o site mostra “sem registro”.",
+  "30ª Sessão Ordinária de 2026, Veto Nº 1 ao Substitutivo Nº 1/2026 ao Projeto de Lei Nº 4/2026 - Total: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Projeto de Decreto Legislativo Nº 27/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Projeto de Lei Nº 80/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Projeto de Lei Nº 81/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Projeto de Lei Nº 82/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 842/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 843/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 844/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 845/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 847/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 849/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 850/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 851/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 852/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 853/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 854/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 855/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 856/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 857/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 858/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 859/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 861/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 862/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 863/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 864/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Requerimento Nº 865/2026: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Moção Nº 549/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Moção Nº 550/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Moção Nº 551/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Moção Nº 552/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "30ª Sessão Ordinária de 2026, Moção Nº 553/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "Em 1794 de 31556 pedidos de bairro o programa não conseguiu ler a rua nem o bairro no texto; eles continuam aparecendo na busca por palavra.",
   "Folha da Prefeitura 2025-04: vencimento do prefeito R$ 9549.82, diferente do subsídio fixado em lei.",
   "Folha da Prefeitura 2025-05: vencimento do prefeito R$ 22282.92, diferente do subsídio fixado em lei.",
   "Folha da Prefeitura 2026-06: vencimento do prefeito R$ 17508.01, diferente do subsídio fixado em lei.",

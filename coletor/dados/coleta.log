@@ -171,3 +171,76 @@
 2026-11-27T14:20:01+00:00 [gabinete] Wagner Rovina: ok
 2026-11-27T14:20:01+00:00 [gabinete] fim: 19 relatórios
 2026-11-27T14:20:01+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas
+2026-12-09T20:19:03+00:00 lista de sessões: HTTP 200, 10 IDs ([1719, 1718, 1717]...)
+2026-12-09T20:19:16+00:00 sessão nova 1719: HTTP 200
+2026-12-09T20:19:27+00:00 sessão 1716 de 2026-12-01 estava sem chamada; pedida de novo: HTTP 200
+2026-12-09T20:19:40+00:00 sessão antiga 1699: HTTP 200
+2026-12-09T20:19:52+00:00 sessão antiga 1698: HTTP 200
+2026-12-09T20:20:05+00:00 sessão antiga 1697: HTTP 200
+2026-12-09T20:20:18+00:00 sessão antiga 1696: HTTP 200
+2026-12-09T20:20:30+00:00 sessão antiga 1695: HTTP 200
+2026-12-09T20:20:42+00:00 sessão antiga 1694: HTTP 200
+2026-12-09T20:20:53+00:00 sessão antiga 1693: HTTP 200
+2026-12-09T20:21:06+00:00 sessão antiga 1692: HTTP 200
+2026-12-09T20:21:17+00:00 sessão antiga 1691: HTTP 200
+2026-12-09T20:21:29+00:00 sessão antiga 1690: HTTP 200
+2026-12-09T20:21:29+00:00 fim: 13 pedidos; total 27 sessões, 511 linhas de presença, 16847 linhas de voto
+2026-12-09T20:21:32+00:00 [proposituras] lista de vereadores: HTTP 200
+2026-12-09T20:21:43+00:00 [proposituras] perfil Dr. Wagner Rovina (id 147): HTTP 200
+2026-12-09T20:21:55+00:00 [proposituras] perfil Fernando da Farmácia (id 125): HTTP 200
+2026-12-09T20:22:05+00:00 [proposituras] perfil Gualter Amado (id 73): HTTP 200
+2026-12-09T20:22:16+00:00 [proposituras] perfil Gutão do Lanche (id 151): HTTP 200
+2026-12-09T20:22:27+00:00 [proposituras] perfil Jacira Chávare (id 155): HTTP 200
+2026-12-09T20:22:37+00:00 [proposituras] perfil Jean Mizzoni (id 156): HTTP 200
+2026-12-09T20:22:48+00:00 [proposituras] perfil Juninho Dias (id 91): HTTP 200
+2026-12-09T20:22:59+00:00 [proposituras] perfil Leco Soares (id 128): HTTP 200
+2026-12-09T20:23:11+00:00 [proposituras] perfil Léo da Padaria (id 70): HTTP 200
+2026-12-09T20:23:23+00:00 [proposituras] perfil Leonora Périco (id 28): HTTP 200
+2026-12-09T20:23:32+00:00 [proposituras] perfil Levi Rossi (id 167): HTTP 200
+2026-12-09T20:23:42+00:00 [proposituras] perfil Lucas Leoncine (id 131): HTTP 200
+2026-12-09T20:23:52+00:00 [proposituras] perfil Marcos Caetano (id 134): HTTP 200
+2026-12-09T20:24:05+00:00 [proposituras] perfil Pastor Miguel Pires (id 138): HTTP 200
+2026-12-09T20:24:18+00:00 [proposituras] perfil Professora Juliana (id 141): HTTP 200
+2026-12-09T20:24:30+00:00 [proposituras] perfil Renan de Angelo (id 160): HTTP 200
+2026-12-09T20:24:41+00:00 [proposituras] perfil Roberta Lima (id 163): HTTP 200
+2026-12-09T20:24:52+00:00 [proposituras] perfil Talitha de Nadai (id 164): HTTP 200
+2026-12-09T20:25:02+00:00 [proposituras] perfil Thiago Brochi (id 100): HTTP 200
+2026-12-09T20:25:02+00:00 [proposituras] 19 vereadores; 19 com ID no SISCAM
+2026-12-09T20:25:36+00:00 [proposituras] exportação CSV Gualter Amado (3033): HTTP 200, 487 KB
+2026-12-09T20:26:09+00:00 [proposituras] exportação CSV Léo da Padaria (3032): HTTP 200, 427 KB
+2026-12-09T20:26:09+00:00 [proposituras] fim
+2026-12-09T20:26:11+00:00 [prefeito] projetos-executivo.csv: HTTP 200, 33 KB
+2026-12-09T20:26:42+00:00 [prefeito] vetos-535.csv: HTTP 200, 2 KB
+2026-12-09T20:27:12+00:00 [prefeito] vetos-536.csv: HTTP 200, 0 KB
+2026-12-09T20:27:43+00:00 [prefeito] vetos-620.csv: HTTP 200, 0 KB
+2026-12-09T20:28:14+00:00 [prefeito] vetos-668.csv: HTTP 200, 0 KB
+2026-12-09T20:28:45+00:00 [prefeito] vetos-633.csv: HTTP 200, 1 KB
+2026-12-09T20:29:16+00:00 [prefeito] vetos-624.csv: HTTP 200, 0 KB
+2026-12-09T20:29:46+00:00 [prefeito] vetos-1473.csv: HTTP 200, 0 KB
+2026-12-09T20:29:46+00:00 [prefeito] fim
+2026-12-09T20:29:47+00:00 [tce] 2026-11: sem registros ainda
+2026-12-09T20:29:59+00:00 [tce] 2026-09: 8585 registros; pago pela Prefeitura R$ 124,835,379.06
+2026-12-09T20:30:11+00:00 [tce] 2026-10: 8461 registros; pago pela Prefeitura R$ 106,062,649.77
+2026-12-09T20:30:11+00:00 [tce] fim
+2026-12-09T20:31:34+00:00 [gabinete] Fernando da Farmácia: ok
+2026-12-09T20:31:39+00:00 [gabinete] Gualter Amado: ok
+2026-12-09T20:31:43+00:00 [gabinete] Gutão do Lanche: ok
+2026-12-09T20:31:48+00:00 [gabinete] Jacira Chavare: ok
+2026-12-09T20:31:52+00:00 [gabinete] Jean Mizzoni: ok
+2026-12-09T20:31:57+00:00 [gabinete] Juninho Dias: ok
+2026-12-09T20:32:02+00:00 [gabinete] Leco Soares: ok
+2026-12-09T20:32:06+00:00 [gabinete] Léo da Padaria: ok
+2026-12-09T20:32:10+00:00 [gabinete] Leonora: ok
+2026-12-09T20:32:15+00:00 [gabinete] Levi Rossi: ok
+2026-12-09T20:32:20+00:00 [gabinete] Lucas Leoncine: ok
+2026-12-09T20:32:25+00:00 [gabinete] Marcos Caetano: ok
+2026-12-09T20:32:29+00:00 [gabinete] Pr. Miguel Pires: ok
+2026-12-09T20:32:33+00:00 [gabinete] Profª Juliana: ok
+2026-12-09T20:32:38+00:00 [gabinete] Renan de Angelo: ok
+2026-12-09T20:32:42+00:00 [gabinete] Roberta Lima: ok
+2026-12-09T20:32:47+00:00 [gabinete] Talitha de Nadai: ok
+2026-12-09T20:32:51+00:00 [gabinete] Thiago Brochi: ok
+2026-12-09T20:32:55+00:00 [gabinete] Wagner Rovina: ok
+2026-12-09T20:32:55+00:00 [gabinete] fim: 19 relatórios
+2026-12-09T20:32:57+00:00 [portal] folha novembro/2026: 171 registros
+2026-12-09T20:32:57+00:00 [portal] novembro/2026: guardadas 88 linhas (vereadores e gabinetes)
