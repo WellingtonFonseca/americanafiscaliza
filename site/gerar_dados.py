@@ -691,8 +691,14 @@ def main():
         sessoes_pub.append({"id": s["id"], "titulo": s["titulo"], "data": s["data"], "url": s["url"],
                             "chamadas": [c["nome"] for c in s["chamadas"]], "votacoes": len(s["votacoes"])})
         for c in s["chamadas"]:
-            checar(len(c["presentes"]) + len(c["ausentes"]) == len(vereadores),
-                   f"{s['titulo']}, {c['nome']}: presentes + ausentes = {len(c['presentes']) + len(c['ausentes'])} (a Câmara tem {len(vereadores)} vereadores)")
+            nomes = c["presentes"] + c["ausentes"]
+            checar(len(nomes) <= len(vereadores) and all(mapa.get(n) for n in nomes),
+                   f"{s['titulo']}, {c['nome']}: todos os {len(nomes)} nomes da chamada ligados a um vereador")
+            if len(nomes) < len(vereadores):
+                # A ata oficial às vezes não traz um vereador na chamada (nem presente nem ausente).
+                # Isso não é falta: o site mostra "sem registro" para ele nessa chamada.
+                faltam = sorted(v["apelido"] for v in vereadores if v["slug"] not in {mapa.get(n) for n in nomes})
+                verif["avisos"].append(f"{s['titulo']}, {c['nome']}: a chamada oficial não traz {', '.join(faltam)} (nem presente nem ausente); o site mostra “sem registro”.")
         for vt in s["votacoes"]:
             if len(vt["votos"]) != len(vereadores):
                 verif["avisos"].append(f"{s['titulo']}, {vt['materia']}: a lista de votos tem {len(vt['votos'])} nomes, não {len(vereadores)}.")
