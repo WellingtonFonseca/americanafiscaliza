@@ -244,3 +244,47 @@
 2026-12-09T20:32:55+00:00 [gabinete] fim: 19 relatórios
 2026-12-09T20:32:57+00:00 [portal] folha novembro/2026: 171 registros
 2026-12-09T20:32:57+00:00 [portal] novembro/2026: guardadas 88 linhas (vereadores e gabinetes)
+2026-12-10T01:47:10+00:00 lista de sessões: HTTP 200, 10 IDs ([1719, 1718, 1717]...)
+2026-12-10T01:47:23+00:00 sessão nova 1718: HTTP 200
+2026-12-10T01:47:35+00:00 sessão antiga 1689: HTTP 200
+2026-12-10T01:47:46+00:00 sessão antiga 1688: HTTP 200
+2026-12-10T01:47:58+00:00 sessão antiga 1687: HTTP 200
+2026-12-10T01:48:10+00:00 sessão antiga 1686: HTTP 200
+2026-12-10T01:48:21+00:00 sessão antiga 1685: HTTP 200
+2026-12-10T01:48:32+00:00 sessão antiga 1684: HTTP 200
+2026-12-10T01:48:44+00:00 sessão antiga 1683: HTTP 200
+2026-12-10T01:48:56+00:00 sessão antiga 1682: HTTP 200
+2026-12-10T01:49:08+00:00 sessão antiga 1681: HTTP 200
+2026-12-10T01:49:19+00:00 sessão antiga 1680: HTTP 200
+2026-12-10T01:49:20+00:00 fim: 12 pedidos; total 38 sessões, 680 linhas de presença, 22728 linhas de voto
+2026-12-10T01:49:22+00:00 [proposituras] lista de vereadores: HTTP 200
+2026-12-10T01:49:22+00:00 [proposituras] 19 vereadores; 19 com ID no SISCAM
+2026-12-10T01:50:07+00:00 [proposituras] proposituras Gutão do Lanche (3163): HTTP 200, 999 KB
+2026-12-10T01:50:46+00:00 [proposituras] proposituras Renan de Angelo (3164): HTTP 200, 659 KB
+2026-12-10T01:50:46+00:00 [proposituras] fim
+2026-12-10T01:50:46+00:00 [prefeito] última coleta em 2026-12-09T20:26:09+00:00; nada a pedir hoje
+2026-12-10T01:50:47+00:00 [tce] 2026-11: sem registros ainda
+2026-12-10T01:50:59+00:00 [tce] 2026-09: 8585 registros; pago pela Prefeitura R$ 124,835,379.06
+2026-12-10T01:51:10+00:00 [tce] 2026-10: 8461 registros; pago pela Prefeitura R$ 106,062,649.77
+2026-12-10T01:51:10+00:00 [tce] fim
+2026-12-10T01:51:28+00:00 [gabinete] Fernando da Farmácia: ok
+2026-12-10T01:51:32+00:00 [gabinete] Gualter Amado: ok
+2026-12-10T01:51:37+00:00 [gabinete] Gutão do Lanche: ok
+2026-12-10T01:51:41+00:00 [gabinete] Jacira Chavare: ok
+2026-12-10T01:51:45+00:00 [gabinete] Jean Mizzoni: ok
+2026-12-10T01:51:49+00:00 [gabinete] Juninho Dias: ok
+2026-12-10T01:51:54+00:00 [gabinete] Leco Soares: ok
+2026-12-10T01:51:58+00:00 [gabinete] Léo da Padaria: ok
+2026-12-10T01:52:02+00:00 [gabinete] Leonora: ok
+2026-12-10T01:52:06+00:00 [gabinete] Levi Rossi: ok
+2026-12-10T01:52:10+00:00 [gabinete] Lucas Leoncine: ok
+2026-12-10T01:52:15+00:00 [gabinete] Marcos Caetano: ok
+2026-12-10T01:52:19+00:00 [gabinete] Pr. Miguel Pires: ok
+2026-12-10T01:52:24+00:00 [gabinete] Profª Juliana: ok
+2026-12-10T01:52:28+00:00 [gabinete] Renan de Angelo: ok
+2026-12-10T01:52:33+00:00 [gabinete] Roberta Lima: ok
+2026-12-10T01:52:37+00:00 [gabinete] Talitha de Nadai: ok
+2026-12-10T01:52:41+00:00 [gabinete] Thiago Brochi: ok
+2026-12-10T01:52:45+00:00 [gabinete] Wagner Rovina: ok
+2026-12-10T01:52:45+00:00 [gabinete] fim: 19 relatórios
+2026-12-10T01:52:45+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas

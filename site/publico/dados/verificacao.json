@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T20:32:57+00:00",
+ "gerado_em": "2026-12-10T01:52:46+00:00",
  "checagens": [
   {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   {
    "ok": true,
-   "texto": "Gutão do Lanche: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2352 no total, todos os anos)"
+   "texto": "Gutão do Lanche: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (2588 no total, todos os anos)"
   },
   {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   {
    "ok": true,
-   "texto": "Renan de Angelo: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (1570 no total, todos os anos)"
+   "texto": "Renan de Angelo: a quantidade de documentos lida em cada tipo bate com o total que a própria página da Câmara mostra (1612 no total, todos os anos)"
   },
   {
    "ok": true,
@@ -88,6 +88,38 @@
   {
    "ok": true,
    "texto": "LOA 2026: a soma das emendas é a mesma para todos os vereadores (R$ 226.736,84)"
+  },
+  {
+   "ok": true,
+   "texto": "13ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "14ª Sessão Ordinária de 2026, Chamada Regimental - 14:08: todos os 18 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "15ª Sessão Ordinária de 2026, Chamada Regimental - 14:17: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "16ª Sessão Ordinária de 2026, Chamada Regimental - 14:12: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "17ª Sessão Ordinária de 2026, Chamada Regimental - 14:08: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "20ª Sessão Ordinária de 2026, Chamada Regimental - 14:09: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "21ª Sessão Ordinária de 2026, Chamada Regimental - 14:19: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
+   "texto": "22ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: todos os 18 nomes da chamada ligados a um vereador"
   },
   {
    "ok": true,
@@ -195,6 +227,10 @@
   },
   {
    "ok": true,
+   "texto": "44ª Sessão Ordinária de 2026, Chamada Regimental - 14:20: todos os 19 nomes da chamada ligados a um vereador"
+  },
+  {
+   "ok": true,
    "texto": "45ª Sessão Ordinária de 2026, Chamada Regimental - 14:00: todos os 19 nomes da chamada ligados a um vereador"
   },
   {
@@ -207,7 +243,7 @@
   },
   {
    "ok": true,
-   "texto": "Prefeito: cada vereador tem um registro em cada uma das 35 votações de matérias do Executivo"
+   "texto": "Prefeito: cada vereador tem um registro em cada uma das 48 votações de matérias do Executivo"
   },
   {
    "ok": true,
@@ -270,6 +306,93 @@
   "Folha: “JACIRA MANEO” (cargo vereador) foi ligado a Jacira Chávare só por uma parte do nome. Conferir.",
   "Folha de novembro/2026: linhas de gabinete que não ligamos a nenhum vereador: GABINETE DA PRESIDÊNCIA (Secretario gabin presidencia).",
   "Folha: não encontramos o pagamento de Levi Rossi como vereador em 22 de 23 meses (2025-02 a 2026-11). O site mostra “não encontrado”, sem adivinhar.",
+  "14ª Sessão Ordinária de 2026, Chamada Regimental - 14:08: a chamada oficial não traz Jacira Chávare (nem presente nem ausente); o site mostra “sem registro”.",
+  "14ª Sessão Ordinária de 2026, Projeto de Lei Nº 39/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Projeto de Lei Nº 13/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Projeto de Lei Nº 21/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Parecer das Comissões Nº 4 ao Projeto de Lei Nº 23/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Projeto de Decreto Legislativo Nº 14/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Projeto de Lei Nº 10/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Projeto de Lei Nº 34/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 446/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 447/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 448/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 449/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 451/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 452/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 453/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 454/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 455/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 456/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 457/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 458/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 459/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 460/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 461/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 462/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 463/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Requerimento Nº 465/2026: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 237/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 245/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 246/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 248/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 250/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 252/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 253/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 254/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 255/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "14ª Sessão Ordinária de 2026, Moção Nº 256/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Chamada Regimental - 14:07: a chamada oficial não traz Jacira Chávare (nem presente nem ausente); o site mostra “sem registro”.",
+  "22ª Sessão Ordinária de 2026, Projeto de Lei Nº 66/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Projeto de Lei Nº 61/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Substitutivo Nº 1/2026 ao Projeto de Lei Nº 4/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Projeto de Lei Nº 42/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Projeto de Decreto Legislativo Nº 21/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Projeto de Lei Nº 59/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 626/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 627/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 630/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 631/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 632/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 633/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 634/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 635/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 636/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 638/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 639/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 640/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 641/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 642/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 643/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 644/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 645/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 646/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 647/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 648/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 649/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 650/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 651/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 652/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 653/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 654/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 655/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 656/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Requerimento Nº 657/2026: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 354/2026 - Congratulação: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 356/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 361/2026 - Agradecimento: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 362/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 363/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 364/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 365/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 366/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 367/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 368/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 369/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 370/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 371/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 372/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
+  "22ª Sessão Ordinária de 2026, Moção Nº 373/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
   "23ª Sessão Ordinária de 2026, Chamada Regimental - 14:10: a chamada oficial não traz Gualter Amado (nem presente nem ausente); o site mostra “sem registro”.",
   "23ª Sessão Ordinária de 2026, Projeto de Decreto Legislativo Nº 23/2026: a lista de votos tem 18 nomes, não 19.",
   "23ª Sessão Ordinária de 2026, Projeto de Lei Nº 61/2026: a lista de votos tem 18 nomes, não 19.",
@@ -335,7 +458,7 @@
   "30ª Sessão Ordinária de 2026, Moção Nº 551/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
   "30ª Sessão Ordinária de 2026, Moção Nº 552/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
   "30ª Sessão Ordinária de 2026, Moção Nº 553/2026 - Aplauso: a lista de votos tem 18 nomes, não 19.",
-  "Em 1794 de 31556 pedidos de bairro o programa não conseguiu ler a rua nem o bairro no texto; eles continuam aparecendo na busca por palavra.",
+  "Em 1795 de 31799 pedidos de bairro o programa não conseguiu ler a rua nem o bairro no texto; eles continuam aparecendo na busca por palavra.",
   "Folha da Prefeitura 2025-04: vencimento do prefeito R$ 9549.82, diferente do subsídio fixado em lei.",
   "Folha da Prefeitura 2025-05: vencimento do prefeito R$ 22282.92, diferente do subsídio fixado em lei.",
   "Folha da Prefeitura 2026-06: vencimento do prefeito R$ 17508.01, diferente do subsídio fixado em lei.",
