@@ -2,10 +2,10 @@
                                                                        VEREADORA LEONORA
            DESPESAS             Janeiro   Fevereiro   Março      Abril     Maio   Junho  Julho       Agosto   Setembro Outubro Novembro Dezembro   Total
 Correspespondências(unidade)                                                                                                                        0
-Impressões/Fotocópias             290       285        191       460      351      397      339       377       140       797                      3627
+Impressões/Fotocópias             290       285        191       460      351      397      339       377       140       797       944            4571
 Telefonia Fixa (minutos)                                                                                                                            0
 Telefefonia Móvel(minutos)                                                                                                                             -
-Combustível(litros)                                                                           2,80                                                    2,80
+Combustível(litros)                                                                           2,80                                 1,00               3,80
 Obs: Através do Ato da Mesa 254/2019, de 5 de Setembro de 2019, a partir do mês de setembro/2019, o relatório será em unidades consumidas e não
 em valores monetários.
 

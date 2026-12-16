@@ -335,3 +335,56 @@
 2026-12-13T03:26:44+00:00 [gabinete] Wagner Rovina: ok
 2026-12-13T03:26:44+00:00 [gabinete] fim: 19 relatórios
 2026-12-13T03:26:45+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas
+2026-12-16T20:26:10+00:00 lista de sessões: HTTP 200, 10 IDs ([1720, 1719, 1718]...)
+2026-12-16T20:26:22+00:00 sessão nova 1720: HTTP 200
+2026-12-16T20:26:36+00:00 sessão antiga 1666: HTTP 200
+2026-12-16T20:26:48+00:00 sessão antiga 1665: HTTP 200
+2026-12-16T20:26:59+00:00 sessão antiga 1664: HTTP 200
+2026-12-16T20:27:09+00:00 sessão antiga 1663: HTTP 404
+2026-12-16T20:27:22+00:00 sessão antiga 1662: HTTP 200
+2026-12-16T20:27:33+00:00 sessão antiga 1661: HTTP 200
+2026-12-16T20:27:46+00:00 sessão antiga 1660: HTTP 200
+2026-12-16T20:28:00+00:00 sessão antiga 1659: HTTP 200
+2026-12-16T20:28:11+00:00 sessão antiga 1658: HTTP 200
+2026-12-16T20:28:25+00:00 sessão antiga 1657: HTTP 200
+2026-12-16T20:28:37+00:00 sessão antiga 1656: HTTP 200
+2026-12-16T20:28:38+00:00 fim: 13 pedidos; total 49 sessões, 897 linhas de presença, 33590 linhas de voto
+2026-12-16T20:28:39+00:00 [proposituras] lista de vereadores: HTTP 200
+2026-12-16T20:28:39+00:00 [proposituras] 19 vereadores; 19 com ID no SISCAM
+2026-12-16T20:29:40+00:00 [proposituras] proposituras Fernando da Farmácia (3689): HTTP 200, 1600 KB
+2026-12-16T20:30:28+00:00 [proposituras] proposituras Professora Juliana (3493): HTTP 200, 1119 KB
+2026-12-16T20:30:28+00:00 [proposituras] fim
+2026-12-16T20:30:29+00:00 [prefeito] projetos-executivo.csv: HTTP 200, 33 KB
+2026-12-16T20:31:00+00:00 [prefeito] vetos-535.csv: HTTP 404, 0 KB (não guardado)
+2026-12-16T20:31:32+00:00 [prefeito] vetos-536.csv: HTTP 200, 0 KB
+2026-12-16T20:32:02+00:00 [prefeito] vetos-620.csv: HTTP 200, 0 KB
+2026-12-16T20:32:33+00:00 [prefeito] vetos-668.csv: HTTP 200, 0 KB
+2026-12-16T20:33:03+00:00 [prefeito] vetos-633.csv: HTTP 200, 1 KB
+2026-12-16T20:33:34+00:00 [prefeito] vetos-624.csv: HTTP 200, 0 KB
+2026-12-16T20:34:05+00:00 [prefeito] vetos-1473.csv: HTTP 200, 0 KB
+2026-12-16T20:34:05+00:00 [prefeito] fim
+2026-12-16T20:34:06+00:00 [tce] 2026-11: sem registros ainda
+2026-12-16T20:34:20+00:00 [tce] 2026-09: 8585 registros; pago pela Prefeitura R$ 124,835,379.06
+2026-12-16T20:34:33+00:00 [tce] 2026-10: 8461 registros; pago pela Prefeitura R$ 106,062,649.77
+2026-12-16T20:34:33+00:00 [tce] fim
+2026-12-16T20:34:47+00:00 [gabinete] Fernando da Farmácia: ok
+2026-12-16T20:34:53+00:00 [gabinete] Gualter Amado: ok
+2026-12-16T20:34:57+00:00 [gabinete] Gutão do Lanche: ok
+2026-12-16T20:35:01+00:00 [gabinete] Jacira Chavare: ok
+2026-12-16T20:35:05+00:00 [gabinete] Jean Mizzoni: ok
+2026-12-16T20:35:09+00:00 [gabinete] Juninho Dias: ok
+2026-12-16T20:35:13+00:00 [gabinete] Leco Soares: ok
+2026-12-16T20:35:19+00:00 [gabinete] Léo da Padaria: ok
+2026-12-16T20:35:23+00:00 [gabinete] Leonora: ok
+2026-12-16T20:35:27+00:00 [gabinete] Levi Rossi: ok
+2026-12-16T20:35:31+00:00 [gabinete] Lucas Leoncine: ok
+2026-12-16T20:35:35+00:00 [gabinete] Marcos Caetano: ok
+2026-12-16T20:35:39+00:00 [gabinete] Pr. Miguel Pires: ok
+2026-12-16T20:35:43+00:00 [gabinete] Profª Juliana: ok
+2026-12-16T20:35:47+00:00 [gabinete] Renan de Angelo: ok
+2026-12-16T20:35:51+00:00 [gabinete] Roberta Lima: ok
+2026-12-16T20:35:55+00:00 [gabinete] Talitha de Nadai: ok
+2026-12-16T20:35:59+00:00 [gabinete] Thiago Brochi: ok
+2026-12-16T20:36:03+00:00 [gabinete] Wagner Rovina: ok
+2026-12-16T20:36:03+00:00 [gabinete] fim: 19 relatórios
+2026-12-16T20:36:03+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas
