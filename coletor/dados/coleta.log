@@ -440,3 +440,55 @@
 2026-12-19T16:15:03+00:00 [gabinete] Wagner Rovina: ok
 2026-12-19T16:15:03+00:00 [gabinete] fim: 19 relatórios
 2026-12-19T16:15:04+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas
+2026-12-23T18:15:25+00:00 lista de sessões: HTTP 200, 10 IDs ([1720, 1719, 1718]...)
+2026-12-23T18:15:25+00:00 nenhuma sessão nova
+2026-12-23T18:15:38+00:00 sessão antiga 1645: HTTP 200
+2026-12-23T18:15:51+00:00 sessão antiga 1644: HTTP 200
+2026-12-23T18:16:04+00:00 sessão antiga 1643: HTTP 200
+2026-12-23T18:16:17+00:00 sessão antiga 1642: HTTP 200
+2026-12-23T18:16:30+00:00 sessão antiga 1641: HTTP 200
+2026-12-23T18:16:42+00:00 sessão antiga 1640: HTTP 200
+2026-12-23T18:16:55+00:00 sessão antiga 1639: HTTP 200
+2026-12-23T18:17:06+00:00 sessão antiga 1638: HTTP 200
+2026-12-23T18:17:17+00:00 sessão antiga 1637: HTTP 200
+2026-12-23T18:17:29+00:00 sessão antiga 1636: HTTP 200
+2026-12-23T18:17:30+00:00 fim: 11 pedidos; total 70 sessões, 1285 linhas de presença, 48971 linhas de voto
+2026-12-23T18:17:33+00:00 [proposituras] lista de vereadores: HTTP 200
+2026-12-23T18:17:33+00:00 [proposituras] 19 vereadores; 19 com ID no SISCAM
+2026-12-23T18:18:25+00:00 [proposituras] proposituras Marcos Caetano (3694): HTTP 200, 1434 KB
+2026-12-23T18:18:58+00:00 [proposituras] exportação CSV Pastor Miguel Pires (3693): HTTP 200, 184 KB
+2026-12-23T18:18:58+00:00 [proposituras] fim
+2026-12-23T18:19:02+00:00 [prefeito] projetos-executivo.csv: HTTP 200, 124 KB (não guardado)
+2026-12-23T18:19:35+00:00 [prefeito] vetos-535.csv: HTTP 200, 187 KB (não guardado)
+2026-12-23T18:20:07+00:00 [prefeito] vetos-536.csv: HTTP 200, 141 KB (não guardado)
+2026-12-23T18:20:40+00:00 [prefeito] vetos-620.csv: HTTP 200, 141 KB (não guardado)
+2026-12-23T18:21:12+00:00 [prefeito] vetos-668.csv: HTTP 200, 154 KB (não guardado)
+2026-12-23T18:21:45+00:00 [prefeito] vetos-633.csv: HTTP 200, 167 KB (não guardado)
+2026-12-23T18:22:17+00:00 [prefeito] vetos-624.csv: HTTP 200, 154 KB (não guardado)
+2026-12-23T18:22:50+00:00 [prefeito] vetos-1473.csv: HTTP 200, 141 KB (não guardado)
+2026-12-23T18:22:50+00:00 [prefeito] fim
+2026-12-23T18:25:05+00:00 [tce] 2026-11: falhou (URLError)
+2026-12-23T18:27:28+00:00 [tce] 2026-09: falhou (URLError)
+2026-12-23T18:29:51+00:00 [tce] 2026-10: falhou (URLError)
+2026-12-23T18:29:51+00:00 [tce] fim
+2026-12-23T18:30:25+00:00 [gabinete] Fernando da Farmácia: ok
+2026-12-23T18:30:30+00:00 [gabinete] Gualter Amado: ok
+2026-12-23T18:30:35+00:00 [gabinete] Gutão do Lanche: ok
+2026-12-23T18:30:39+00:00 [gabinete] Jacira Chavare: ok
+2026-12-23T18:30:44+00:00 [gabinete] Jean Mizzoni: ok
+2026-12-23T18:30:49+00:00 [gabinete] Juninho Dias: ok
+2026-12-23T18:30:54+00:00 [gabinete] Leco Soares: ok
+2026-12-23T18:30:59+00:00 [gabinete] Léo da Padaria: ok
+2026-12-23T18:31:03+00:00 [gabinete] Leonora: ok
+2026-12-23T18:31:08+00:00 [gabinete] Levi Rossi: ok
+2026-12-23T18:31:13+00:00 [gabinete] Lucas Leoncine: ok
+2026-12-23T18:31:18+00:00 [gabinete] Marcos Caetano: ok
+2026-12-23T18:31:23+00:00 [gabinete] Pr. Miguel Pires: ok
+2026-12-23T18:31:28+00:00 [gabinete] Profª Juliana: ok
+2026-12-23T18:31:32+00:00 [gabinete] Renan de Angelo: ok
+2026-12-23T18:31:37+00:00 [gabinete] Roberta Lima: ok
+2026-12-23T18:31:42+00:00 [gabinete] Talitha de Nadai: ok
+2026-12-23T18:31:46+00:00 [gabinete] Thiago Brochi: ok
+2026-12-23T18:31:51+00:00 [gabinete] Wagner Rovina: ok
+2026-12-23T18:31:51+00:00 [gabinete] fim: 19 relatórios
+2026-12-23T18:31:51+00:00 [portal] todas as folhas desde o início do mandato já estão guardadas
